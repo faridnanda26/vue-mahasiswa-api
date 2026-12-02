@@ -15,6 +15,34 @@ Materi lengkap: <https://pahrulirfan.github.io/pwl/>
 - Detail, tambah, dan hapus mahasiswa
 - Matakuliah dan Tentang masih data tiruan seperti di Materi 11
 
+## Download dan Install
+
+**Yang perlu disiapkan**
+
+| Kebutuhan | Keterangan |
+|---|---|
+| Node.js 22.18 atau lebih baru | Materi memakai Node 24. Cek dengan `node -v`. |
+| Git | Hanya bila memilih cara A. |
+| `api-mahasiswa` yang sudah berjalan | Backend dan database MySQL-nya, lihat bagian Menjalankan di bawah. |
+
+**Cara A: `git clone`.**
+
+```bash
+git clone https://github.com/pahrulirfan/vue-mahasiswa-api.git
+cd vue-mahasiswa-api
+```
+
+**Cara B: ZIP.** Buka <https://github.com/pahrulirfan/vue-mahasiswa-api>, klik **Code → Download ZIP**,
+ekstrak, lalu buka terminal di folder hasil ekstrak (`vue-mahasiswa-api-main`).
+
+**Install dependency:**
+
+```bash
+npm install
+```
+
+Project ini butuh backend yang berjalan (lihat bagian Menjalankan). Kalau ingin menyimpan perubahan sendiri di GitHub, klik **Fork** dulu di halaman repository, lalu clone hasil fork itu.
+
 ## Menjalankan
 
 Backend harus berjalan lebih dulu. Ikuti
@@ -25,7 +53,6 @@ Lalu di folder project ini:
 
 ```bash
 cp .env.example .env     # Windows (Command Prompt): copy .env.example .env
-npm install
 npm run dev
 ```
 

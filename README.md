@@ -21,7 +21,7 @@ Materi lengkap: <https://pahrulirfan.github.io/pwl/>
 
 | Kebutuhan | Keterangan |
 |---|---|
-| Node.js 22.18 atau lebih baru | Materi memakai Node 24. Cek dengan `node -v`. |
+| Node.js 22.12 atau lebih baru | Syarat Vite 8 (atau Node 20.19+). Materi memakai Node 24. Cek dengan `node -v`. |
 | Git | Hanya bila memilih cara A. |
 | `api-mahasiswa` yang sudah berjalan | Backend dan database MySQL-nya, lihat bagian Menjalankan di bawah. |
 

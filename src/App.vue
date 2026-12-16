@@ -32,7 +32,7 @@ function keluar() {
 }
 
 .menu a {
-  color: #4b5563;
+  color: #416a43;
   text-decoration: none;
 }
 

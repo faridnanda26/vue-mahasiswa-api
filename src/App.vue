@@ -32,12 +32,12 @@ function keluar() {
 }
 
 .menu a {
-  color: #416a43;
+  color: #4b5563;
   text-decoration: none;
 }
 
 .menu a.router-link-exact-active {
-  color: #0891b2;
+  color: #9e08b2;
   font-weight: bold;
 }
 
